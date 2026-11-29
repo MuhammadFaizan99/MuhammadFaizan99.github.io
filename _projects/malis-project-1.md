@@ -1,5 +1,5 @@
 ---
-title: "Design and Evaluation of Intelligent Fishing Agents Using Multi-Armed Bandit Algorithms and Reinforcement Learning"
+title: "Reinforcement Learning and Multi-Armed Bandits: Design and Evaluation of Intelligent Fishing Agents"
 collection: projects
 category: academic
 venue: "EURECOM, France"
