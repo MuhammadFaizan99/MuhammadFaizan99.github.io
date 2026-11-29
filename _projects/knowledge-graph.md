@@ -1,5 +1,5 @@
 ---
-title: "Automated Knowledge Graph Construction Using Natural Language Processing, Large Language Models, RDF, and Semantic Web Technologies"
+title: "Construction and Querying of a Cycling Domain Knowledge Graph Using NLP, Large Language Models, RDF, and SPARQL"
 collection: projects
 category: academic
 venue: "EURECOM, France"
