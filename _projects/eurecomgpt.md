@@ -1,5 +1,5 @@
 ---
-title: "EurecomGPT: Design, Development, and Deployment of a Cloud-Native Language Model Using Google Cloud Platform"
+title: "EurecomGPT: Implementation, Cloud Deployment, and Performance Evaluation of a Transformer-Based Language Model on Google Cloud Platform"
 collection: projects
 category: academic
 venue: "EURECOM, France"
