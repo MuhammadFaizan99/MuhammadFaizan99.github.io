@@ -84,8 +84,6 @@ publication_category:
     title: 'Published Articles'
   submitted:
     title: 'Submitted Articles'
-  theses:
-    title: 'Academic Theses'
   active:
     title: 'Active Research Projects'
 
@@ -229,6 +227,9 @@ collections:
     output: true
     permalink: /:collection/:path/
   talks:
+    output: true
+    permalink: /:collection/:path/
+  projects:
     output: true
     permalink: /:collection/:path/
 
