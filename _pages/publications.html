@@ -1,3 +1,4 @@
+
 ---
 layout: archive
 permalink: /publications/
@@ -32,3 +33,42 @@ author_profile: true
     {% include archive-single.html post=post index=section_idx %}
   {% endfor %}
 {% endif %}
+
+<!-- Academic Projects at EURECOM -->
+
+<h2>Academic Projects at EURECOM</h2>
+<hr />
+
+<p><i>MSc in Computer Science (Data Science)</i></p>
+
+{%- assign project_idx = 0 -%}
+
+{% for post in site.projects reversed %}
+  {% if post.category == "academic" %}
+
+    {%- assign project_idx = project_idx | plus: 1 -%}
+
+    <div class="archive__item" style="margin-bottom: 25px;">
+
+      <h3 class="archive__item-title">
+        {{ project_idx }}. {{ post.title }}
+      </h3>
+
+      <p>
+        <strong>Course:</strong> {{ post.course }}<br />
+        <strong>Institution:</strong> {{ post.venue }}<br />
+        <strong>Semester:</strong> {{ post.semester }}
+      </p>
+
+      {% if post.projecturl %}
+        <a href="{{ post.projecturl }}">View Project</a>
+      {% endif %}
+
+      {% if post.githuburl %}
+        | <a href="{{ post.githuburl }}">Source Code</a>
+      {% endif %}
+
+    </div>
+
+  {% endif %}
+{% endfor %}
